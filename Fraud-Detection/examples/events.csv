@@ -1,0 +1,5 @@
+event_id,tenant_id,location_id,occurred_at,kind,amount,actor_id,session_seconds
+evt-001,tenant-demo,location-01,2026-01-02T10:00:00+00:00,sale,1200.00,,1800
+evt-002,tenant-demo,location-01,2026-01-02T11:00:00+00:00,sale,800.00,,8200
+evt-003,tenant-demo,location-01,2026-01-02T12:00:00+00:00,removal,90.00,operator-17,
+evt-004,tenant-demo,location-01,2026-01-02T13:00:00+00:00,void,75.00,operator-17,

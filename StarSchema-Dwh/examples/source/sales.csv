@@ -1,0 +1,4 @@
+event_id,tenant_key,outlet_key,item_key,occurred_at,quantity,gross_amount,discount_amount,status
+evt-001,tenant-a,outlet-1,item-1,2026-08-01T10:15:00+07:00,2,120000,10000,completed
+evt-002,tenant-b,outlet-1,item-1,2026-08-01T11:30:00+07:00,1,35000,0,completed
+evt-003,tenant-b,outlet-1,item-1,2026-08-01T12:00:00+07:00,1,35000,0,voided

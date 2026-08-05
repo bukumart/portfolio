@@ -1,0 +1,12 @@
+basket_id,tenant_id,location_id,occurred_at,item_id
+order-001,demo,store-a,2026-01-03T10:00:00Z,coffee
+order-001,demo,store-a,2026-01-03T10:00:00Z,croissant
+order-002,demo,store-a,2026-01-04T11:00:00Z,coffee
+order-002,demo,store-a,2026-01-04T11:00:00Z,croissant
+order-002,demo,store-a,2026-01-04T11:00:00Z,sandwich
+order-003,demo,store-a,2026-01-05T12:00:00Z,coffee
+order-003,demo,store-a,2026-01-05T12:00:00Z,sandwich
+order-004,demo,store-b,2026-01-05T12:00:00Z,tea
+order-004,demo,store-b,2026-01-05T12:00:00Z,cake
+order-005,demo,store-b,2026-01-06T12:00:00Z,tea
+order-005,demo,store-b,2026-01-06T12:00:00Z,cake

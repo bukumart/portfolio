@@ -1,0 +1,11 @@
+[pipeline]
+lookback_days = 3
+currency = "IDR"
+
+[source]
+kind = "csv"
+path = "examples/source"
+
+[warehouse]
+url = "sqlite:///warehouse.db"
+

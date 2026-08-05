@@ -1,0 +1,4 @@
+organization_id,location_id,material_id,on_hand,scheduled_receipts,safety_stock,lead_time_days,minimum_order_quantity,order_multiple
+demo,central,rice-kg,4,0,2,2,5,5
+demo,central,chicken-kg,2,0,1,1,2,1
+

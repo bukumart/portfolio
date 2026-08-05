@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "menu-recommendation-engine"
+version = "0.1.0"
+description = "A privacy-aware, multi-tenant batch recommendation engine for food-service transactions."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Menu Recommendation contributors" }]
+dependencies = [
+  "psycopg[binary]>=3.2,<4",
+  "SQLAlchemy>=2.0,<3",
+  "typer>=0.15,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.15,<2",
+  "pytest>=8.3,<9",
+  "pytest-cov>=6,<7",
+  "ruff>=0.11,<1",
+]
+
+[project.scripts]
+menu-recommender = "menu_recommender.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/menu_recommender"]
+
+[tool.pytest.ini_options]
+addopts = "--strict-markers --cov=menu_recommender --cov-report=term-missing"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["menu_recommender"]
+

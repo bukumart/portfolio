@@ -1,0 +1,13 @@
+{
+  "candidates": [
+    {"candidate_id": "ZONE-A", "location": "north", "material_type": "saprolite", "quantity": 120000, "attributes": {"nickel_grade": 1.82, "iron_grade": 14.2}, "unit_cost": 31.5},
+    {"candidate_id": "ZONE-B", "location": "east", "material_type": "saprolite", "quantity": 95000, "attributes": {"nickel_grade": 1.95, "iron_grade": 12.8}, "unit_cost": 36.0}
+  ],
+  "scenario": {
+    "scenario_id": "BASE-2026",
+    "material_type": "saprolite",
+    "constraints": [{"attribute": "nickel_grade", "minimum": 1.6}, {"attribute": "iron_grade", "maximum": 16.0}],
+    "criteria": [{"name": "nickel_grade", "weight": 5, "direction": "maximize"}, {"name": "quantity", "weight": 3, "direction": "maximize"}, {"name": "unit_cost", "weight": 4, "direction": "minimize"}]
+  }
+}
+

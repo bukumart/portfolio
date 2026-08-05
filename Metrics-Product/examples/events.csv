@@ -1,0 +1,6 @@
+event_id,tenant_id,occurred_at,kind,amount,user_id,dimensions
+evt-001,tenant-a,2026-01-15T09:00:00+00:00,order_completed,125.50,user-1,"{""channel"":""web""}"
+evt-002,tenant-a,2026-01-15T10:00:00+00:00,user_active,0,user-1,"{""channel"":""web""}"
+evt-003,tenant-a,2026-01-15T11:00:00+00:00,order_refunded,10.00,user-1,"{""channel"":""web""}"
+evt-004,tenant-b,2026-01-15T12:00:00+00:00,order_completed,75.00,user-2,"{""channel"":""store""}"
+

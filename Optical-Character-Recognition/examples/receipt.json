@@ -1,0 +1,12 @@
+{
+  "source": "/data/receipt.png",
+  "merchant": "Corner Market",
+  "currency": "USD",
+  "items": [
+    {"description": "Coffee Beans", "amount": "12.50", "quantity": null, "confidence": 91.0}
+  ],
+  "totals": {"subtotal": "12.50", "tax": "1.25", "discount": null, "total": "13.75"},
+  "raw_text": "Corner Market\nCoffee Beans 12.50\nSubtotal 12.50\nTax 1.25\nGrand Total USD 13.75",
+  "ocr_confidence": 93.0,
+  "warnings": []
+}

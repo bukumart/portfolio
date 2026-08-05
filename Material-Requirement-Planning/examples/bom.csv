@@ -1,0 +1,4 @@
+organization_id,finished_item_id,material_id,quantity_per_unit,yield_factor,waste_factor
+demo,katsu-bowl,rice-kg,0.15,1,0.02
+demo,katsu-bowl,chicken-kg,0.12,0.95,0.03
+

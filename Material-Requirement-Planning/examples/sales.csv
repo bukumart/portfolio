@@ -1,0 +1,6 @@
+organization_id,location_id,item_id,business_date,quantity
+demo,central,katsu-bowl,2026-07-28,12
+demo,central,katsu-bowl,2026-07-29,10
+demo,central,katsu-bowl,2026-07-30,14
+demo,central,katsu-bowl,2026-07-31,11
+

@@ -1,0 +1,12 @@
+{
+  "input_path": "examples/daily_sales.csv",
+  "output_directory": "data/published",
+  "forecast_horizon_days": 30,
+  "minimum_history_days": 28,
+  "minimum_observed_days": 14,
+  "activity_window_days": 14,
+  "validation_days": 7,
+  "season_length_days": 7,
+  "negative_forecast_policy": "floor_zero"
+}
+
